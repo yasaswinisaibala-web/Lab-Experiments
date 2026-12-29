@@ -43,3 +43,14 @@ Week-5
 4.A menu-driven C program using the switch statement to simulate this calculator.
 
 5.To find the given year is a leap year or not.
+
+week-6
+
+1. to find the factorial of a given number using any loop.
+
+2.find the given number is prime or not.
+
+3.checking a number palindrome.
+
+4.construct a pyramid of numbers.
+3. 
