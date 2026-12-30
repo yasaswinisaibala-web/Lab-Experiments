@@ -3,8 +3,8 @@ struct student {
     int marks[5];
                  int total; 
                  float avg; 
-               }
-; int main() 
+               };
+ int main() 
 {
     struct student s[100]; 
     int n, i, j; 
