@@ -53,4 +53,5 @@ week-6
 3.checking a number palindrome.
 
 4.construct a pyramid of numbers.
-3. 
+
+
